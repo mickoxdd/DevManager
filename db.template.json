@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "123",
+      "id": "template-id-1"
+    }
+  ],
+  "projects": [
+    {
+      "id": "template-p-1",
+      "name": "Примерен Проект",
+      "status": "В процес"
+    }
+  ]
+}
